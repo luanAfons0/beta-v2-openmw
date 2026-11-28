@@ -4,7 +4,7 @@ An unofficial prototype of a new [openmw.org](https://openmw.org) website, built
 
 OpenMW is a free, open-source engine that runs Morrowind. Its website runs on WordPress today. The team wants to move to a static site that GitLab CI builds and publishes. This repo explores that move. The goal comes from GitLab issue [#6076 "Revamp our website"](https://gitlab.com/OpenMW/openmw/-/issues/6076).
 
-> **Status:** early work. This is not the official site, and the OpenMW team has not adopted it. The first page is Downloads.
+> **This repository moved to https://gitlab.com/OpenMW/website.** The OpenMW team adopted it, and the site runs at https://beta.openmw.org. This copy is archived. Send changes to the GitLab project.
 
 ## Goals
 
